@@ -9,4 +9,4 @@ This package provides two online statistical tests, which examine whether the st
 3. The innovations should be accepted as white.
 
 ___
-[1]: Bar-Shalom, Y., Li, X.R. and Kirubarajan, T., 2004. Estimation with applications to tracking and navigation: theory algorithms and software. John Wiley & Sons.
+[1] Bar-Shalom, Y., Li, X.R. and Kirubarajan, T., 2004. Estimation with applications to tracking and navigation: theory algorithms and software. John Wiley & Sons.
